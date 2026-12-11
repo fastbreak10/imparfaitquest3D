@@ -1,0 +1,18 @@
+{
+  "_comment": "Modèle facultatif pour l'enseignante : renommez ce fichier en custom-challenges.json pour modifier ou ajouter des défis sans toucher au code du jeu.",
+  "challenges": [
+    {
+      "id": "w1_001",
+      "world": 1,
+      "category": "terminaisons",
+      "difficulty": 1,
+      "format": "mcq",
+      "prompt": "Complète : « Autrefois, je ___ souvent les sentiers de la forêt. » (explorer)",
+      "choices": ["explorais", "explorait", "exploraient", "explorions"],
+      "answer": "explorais",
+      "hint": "Avec « je », quelle est toujours la terminaison de l’imparfait ?",
+      "explanation": "Avec « je », la terminaison de l’imparfait est toujours -ais : j’explorais.",
+      "analysis": { "subject": "je", "radical": "explor", "ending": "ais" }
+    }
+  ]
+}
